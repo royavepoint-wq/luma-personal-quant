@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Node
+node_modules/
+.next/
+out/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# User financial screenshots
+screenshots/holdings/*
+screenshots/trades/*
+
+# Preserve empty directories
+!screenshots/holdings/.gitkeep
+!screenshots/trades/.gitkeep

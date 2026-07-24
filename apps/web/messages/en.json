@@ -1,0 +1,68 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "portfolio": "Portfolio",
+    "transactions": "Transactions",
+    "imports": "Imports",
+    "journal": "Journal",
+    "research": "Research",
+    "analytics": "Analytics",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "greeting": "Good afternoon, Roy.",
+    "welcome": "Welcome back to your investment workspace.",
+    "quickActions": "Quick Actions",
+    "yourPortfolios": "Your Portfolios",
+    "createPortfolio": "Create Portfolio",
+    "importHoldings": "Import Holdings",
+    "startResearch": "Start Research",
+    "reviewJournal": "Review Journal",
+    "emptyTitle": "Your investment journey starts with a portfolio.",
+    "emptyDescription": "Create your first portfolio to begin organizing your investments."
+  },
+  "portfolio": {
+    "title": "Portfolios",
+    "description": "Manage your investment portfolios.",
+    "create": "Create Portfolio",
+    "name": "Portfolio Name",
+    "baseCurrency": "Base Currency",
+    "descriptionField": "Description",
+    "createdDate": "Created Date",
+    "cancel": "Cancel",
+    "creating": "Creating...",
+    "emptyTitle": "No portfolios yet",
+    "emptyDescription": "Create your first portfolio to begin."
+  },
+  "transactions": {
+    "title": "Transactions",
+    "description": "Review your investment transactions."
+  },
+  "imports": {
+    "title": "Imports",
+    "description": "Import holdings and transaction data."
+  },
+  "journal": {
+    "title": "Journal",
+    "description": "Record and review your investment decisions."
+  },
+  "research": {
+    "title": "Research",
+    "description": "Conduct research on your investments."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Analyse your portfolio performance."
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your workspace preferences."
+  },
+  "common": {
+    "english": "English",
+    "simplifiedChinese": "简体中文",
+    "loading": "Loading...",
+    "refresh": "Refresh",
+    "unavailable": "—"
+  }
+}

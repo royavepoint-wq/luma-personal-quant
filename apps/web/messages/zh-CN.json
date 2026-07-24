@@ -1,0 +1,68 @@
+{
+  "navigation": {
+    "dashboard": "仪表盘",
+    "portfolio": "投资组合",
+    "transactions": "交易记录",
+    "imports": "数据导入",
+    "journal": "投资日志",
+    "research": "投资研究",
+    "analytics": "数据分析",
+    "settings": "设置"
+  },
+  "dashboard": {
+    "greeting": "下午好，Roy。",
+    "welcome": "欢迎回到你的个人投资工作台。",
+    "quickActions": "快捷操作",
+    "yourPortfolios": "我的投资组合",
+    "createPortfolio": "创建投资组合",
+    "importHoldings": "导入持仓",
+    "startResearch": "开始研究",
+    "reviewJournal": "查看投资日志",
+    "emptyTitle": "从创建一个投资组合开始你的投资记录。",
+    "emptyDescription": "创建你的第一个投资组合，开始整理和管理投资。"
+  },
+  "portfolio": {
+    "title": "投资组合",
+    "description": "管理你的个人投资组合。",
+    "create": "创建投资组合",
+    "name": "投资组合名称",
+    "baseCurrency": "基础货币",
+    "descriptionField": "描述",
+    "createdDate": "创建日期",
+    "cancel": "取消",
+    "creating": "正在创建……",
+    "emptyTitle": "暂无投资组合",
+    "emptyDescription": "创建你的第一个投资组合以开始使用。"
+  },
+  "transactions": {
+    "title": "交易记录",
+    "description": "查看你的投资交易记录。"
+  },
+  "imports": {
+    "title": "数据导入",
+    "description": "导入持仓和交易数据。"
+  },
+  "journal": {
+    "title": "投资日志",
+    "description": "记录和回顾你的投资决策。"
+  },
+  "research": {
+    "title": "投资研究",
+    "description": "对投资标的进行研究分析。"
+  },
+  "analytics": {
+    "title": "数据分析",
+    "description": "分析你的投资组合表现。"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "管理你的工作台偏好设置。"
+  },
+  "common": {
+    "english": "English",
+    "simplifiedChinese": "简体中文",
+    "loading": "加载中……",
+    "refresh": "刷新",
+    "unavailable": "—"
+  }
+}

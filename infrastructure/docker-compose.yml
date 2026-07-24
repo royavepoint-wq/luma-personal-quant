@@ -1,0 +1,25 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: luma-quant-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: luma_quant
+      POSTGRES_USER: luma
+      POSTGRES_PASSWORD: luma_local_password
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - luma_quant_postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U luma -d luma_quant"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  luma_quant_postgres_data:

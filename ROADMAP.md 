@@ -1,0 +1,86 @@
+# Luma Personal Investment Workspace
+
+## Phase 1 — Foundation ✅
+
+- [x] Project structure
+- [x] PostgreSQL
+- [x] SQLAlchemy models
+- [x] Alembic
+- [x] Next.js
+- [x] Tailwind CSS
+- [x] Application shell
+- [x] English / Chinese localization foundation
+
+---
+
+## Phase 2 — Portfolio Management 🚧
+
+### Frontend
+
+- [ ] Portfolio list
+- [ ] Portfolio empty state
+- [ ] Create Portfolio dialog
+- [ ] Validation
+- [ ] Loading state
+- [ ] Error state
+- [ ] Success notification
+
+### Backend
+
+- [ ] Portfolio API
+- [ ] CRUD endpoints
+- [ ] API tests
+
+### Integration
+
+- [ ] Connect frontend to FastAPI
+- [ ] Verify PostgreSQL persistence
+
+---
+
+## Phase 3 — Dashboard
+
+- [ ] Dashboard cards
+- [ ] Portfolio overview
+- [ ] Recent activity
+
+---
+
+## Phase 4 — Screenshot Import
+
+- [ ] Upload screenshot
+- [ ] OCR
+- [ ] Review extracted data
+- [ ] Confirm import
+
+---
+
+## Phase 5 — Transactions
+
+- [ ] Transaction list
+- [ ] Manual transaction entry
+- [ ] Import history
+
+---
+
+## Phase 6 — Research
+
+- [ ] Watchlist
+- [ ] Research notes
+- [ ] AI Research Agent
+
+---
+
+## Phase 7 — Investment Journal
+
+- [ ] Journal timeline
+- [ ] Investment thesis
+- [ ] Review history
+
+---
+
+## Phase 8 — Analytics
+
+- [ ] Performance
+- [ ] Allocation
+- [ ] Risk

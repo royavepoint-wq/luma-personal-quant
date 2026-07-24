@@ -1,0 +1,237 @@
+# Luma - TODO
+
+> Current Sprint: Foundation → Portfolio Management MVP
+
+Last Updated: 2026-07-23
+
+---
+
+# Sprint Goal
+
+Deliver the first end-to-end business feature:
+
+**Portfolio Management**
+
+By the end of this sprint, users should be able to:
+
+- Create a portfolio
+- View portfolio list
+- Save to PostgreSQL
+- Retrieve portfolios from FastAPI
+- Display portfolios in the frontend
+
+---
+
+# Priority 1 - Project Foundation
+
+## Documentation
+
+- [ ] Create README.md
+- [ ] Create ROADMAP.md
+- [ ] Create TODO.md
+- [ ] Add project architecture diagram
+- [ ] Add development workflow documentation
+
+---
+
+## Repository
+
+- [ ] Initialize Git repository (if not already)
+- [ ] Create .gitignore
+- [ ] Create first meaningful commit
+- [ ] Push to GitHub after Portfolio MVP is completed
+
+---
+
+# Priority 2 - Backend
+
+## Infrastructure
+
+- [ ] Verify PostgreSQL container
+- [ ] Start FastAPI successfully
+- [ ] Verify Swagger UI
+- [ ] Verify database connection
+
+---
+
+## Portfolio API
+
+- [ ] GET /api/v1/portfolios
+- [ ] GET /api/v1/portfolios/{id}
+- [ ] POST /api/v1/portfolios
+- [ ] PUT /api/v1/portfolios/{id}
+- [ ] DELETE /api/v1/portfolios/{id}
+
+---
+
+## Validation
+
+- [ ] Pydantic request models
+- [ ] Pydantic response models
+- [ ] Error handling
+- [ ] Input validation
+
+---
+
+## Testing
+
+- [ ] Test Create Portfolio
+- [ ] Test List Portfolio
+- [ ] Test Update Portfolio
+- [ ] Test Delete Portfolio
+
+---
+
+# Priority 3 - Frontend
+
+## Application Shell
+
+- [x] Sidebar
+- [x] Layout
+- [x] Routing
+- [x] i18n
+- [x] Language switch
+
+---
+
+## Portfolio Page
+
+- [ ] Portfolio page layout
+- [ ] Empty state
+- [ ] Portfolio cards
+- [ ] Create Portfolio button
+- [ ] Create Portfolio dialog
+- [ ] Form validation
+- [ ] Loading state
+- [ ] Success notification
+- [ ] Error notification
+
+---
+
+## Dashboard
+
+- [ ] Dashboard page
+- [ ] Portfolio summary cards
+- [ ] Recent activity
+- [ ] Quick actions
+
+---
+
+# Priority 4 - Integration
+
+- [ ] Connect Portfolio page to GET API
+- [ ] Connect Create Portfolio dialog to POST API
+- [ ] Refresh portfolio list after creation
+- [ ] Handle API loading state
+- [ ] Handle API error state
+
+---
+
+# Priority 5 - Quality
+
+## Frontend
+
+- [ ] npm run lint
+- [ ] npm run build
+- [ ] Responsive layout
+- [ ] Dark mode support (future)
+
+---
+
+## Backend
+
+- [ ] API documentation
+- [ ] Logging
+- [ ] Exception handling
+
+---
+
+# Future Backlog
+
+## Transaction Module
+
+- [ ] Transaction List
+- [ ] Add Transaction
+- [ ] Edit Transaction
+- [ ] Delete Transaction
+
+---
+
+## Dashboard
+
+- [ ] Portfolio allocation
+- [ ] Daily P/L
+- [ ] Performance chart
+
+---
+
+## Screenshot Import
+
+- [ ] Upload screenshot
+- [ ] OCR extraction
+- [ ] AI review
+- [ ] Import confirmation
+
+---
+
+## Investment Journal
+
+- [ ] Journal entries
+- [ ] Investment thesis
+- [ ] Review notes
+
+---
+
+## AI Research
+
+- [ ] Company research
+- [ ] AI summary
+- [ ] Watchlist
+- [ ] News analysis
+
+---
+
+## Analytics
+
+- [ ] Asset allocation
+- [ ] Sector allocation
+- [ ] Risk analysis
+- [ ] Performance analysis
+
+---
+
+# Definition of Done
+
+Portfolio Management MVP is complete when:
+
+- [ ] Backend APIs are working
+- [ ] Portfolio data is stored in PostgreSQL
+- [ ] Frontend displays portfolio list
+- [ ] User can create a portfolio
+- [ ] English and Chinese both work
+- [ ] No console errors
+- [ ] No API errors
+- [ ] README is updated
+- [ ] Code committed to Git
+- [ ] Pushed to GitHub
+
+---
+
+# Notes
+
+Current focus:
+
+> Build one complete feature before starting another.
+
+Current feature:
+
+**Portfolio Management**
+
+Do NOT start:
+
+- Transaction Module
+- OCR
+- AI Research
+- Analytics
+
+until Portfolio Management MVP is completed.
